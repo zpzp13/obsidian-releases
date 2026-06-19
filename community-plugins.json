@@ -1,4 +1,4 @@
-[
+﻿[
   {
     "id": "table-editor-obsidian",
     "name": "Advanced Tables",
@@ -34312,5 +34312,13 @@
     "author": "Jackson Woodard",
     "description": "Import RPG Homebrew JSON as rendered TTRPG statblocks, receive direct website exports, and roll clickable dice notation. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "kilowattrl/rpg-homebrew-importer"
+  }
+,
+  {
+    "id": "writing-menu",
+    "name": "Writing Menu",
+    "author": "zpzp13",
+    "description": "A writing environment customization plugin with typography controls, focus mode, smart quotes, text substitution, typewriter scroll, word counter, and more.",
+    "repo": "zpzp13/obsidian-writing-menu"
   }
 ]
